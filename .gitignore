@@ -1,0 +1,16 @@
+# Локальная база
+bot.db
+*.db
+*.sqlite3
+
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
